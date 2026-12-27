@@ -7,7 +7,7 @@
 
 ---
 
-## 💼 Stage front end · AriMayi
+## 💼 Stage Front-End · AriMayi
 *Juillet à novembre 2026*
 
 > **From Idea to Market :** accompagner les entrepreneurs de l’idée au projet concret.
